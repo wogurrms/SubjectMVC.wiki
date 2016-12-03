@@ -13,7 +13,7 @@
       로직 수행 후 저장된 해쉬맵을 jsp 페이지로 Model 에 저장하여 넘겨준 후 jsp 페이지에서 출력해준다.
       
       jsp페이지에서는 테이블 형식으로 각 key값과 value를 출력하고 상세보기 를 클릭 할 경우 
-      //<a href="${pageContext.request.contextPath}/subjectsForSemester?semester=${subject.key}">상세보기</a>
+      //<a href="${pageContext.request.contextPath}/subjectsForSemester?semester=${subject.key}"/>상세보기
       a태그를 이용하여 선택된 항목의 key값을 다시 컨트롤러로 보내준다. 그 후 컨트롤러에서는 
                 //String[] arr;
 		//arr = semester.split("-");
@@ -26,9 +26,9 @@
       위 메소드와 다른점은 이수구분의 값이 매번 다르기 때문에 비교부분에서 map.getOrDefault(key,0) 을 이용하여 키값이 있으면 얻어
       오고 없을 시 0을 가져와서 sum 값을 계속 갱신하고 value 값에 저장해 준 후 jsp 페이지로 해쉬맵을 전달하고 view 에서는 가져온
       맵의 데이터들을 출력 해 주며 마지막 총합 부분은 jstl core 태그를 이용하여 
-      	//<c:set var="sum" value="0"></c:set>
+      	//<c:set var="sum" value="0"/>
            //forEach 부분에서 
-	   //<c:set var="sum" value="${sum+subject.value}"></c:set>
+	   //<c:set var="sum" value="${sum+subject.value}"/>
            태그를 이용하여 sum 값을 더해서 출력해준다.
         //<tr>
 	
