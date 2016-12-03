@@ -12,10 +12,8 @@
       를 이용하여 sum += grade; 하여 sum 값을 HashMap 에 value로 계속 갱신해 가며 저장한다.
       로직 수행 후 저장된 해쉬맵을 jsp 페이지로 Model 에 저장하여 넘겨준 후 jsp 페이지에서 출력해준다.
       jsp페이지에서는 테이블 형식으로 각 key값과 value를 출력하고 상세보기 를 클릭 할 경우 
-
   a href="${pageContext.request.contextPath}/subjectsForSemester?semester=${subject.key}" 상세보기
       a태그를 이용하여 선택된 항목의 key값을 다시 컨트롤러로 보내준다. 
-      
       그 후 컨트롤러에서는 
       String[] arr;
       arr = semester.split("-");
