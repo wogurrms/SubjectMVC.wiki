@@ -6,6 +6,7 @@
 4. SubjectMapper 에서 추출한 테이블을 맵핑하도록 설정해준다.
 5. home.jsp 에 1~4번 항목을 만들고 클릭할 경우 넘어가는 Request를 설정해준다.
 6. SubjectController 에서 넘어온 Request를 RequestMapping 으로 각자의 메소드에 맵핑시켜준다.
+
  6-1. 학기별 총학점 출력을 위해 subjectService.getCurrent() 를 이용하여 모든 데이터를 가져온 후
       HashMape<String,Integer> 을 만들어서 year+semester를 스트링타입으로 키값으로 설정하고 subject.getGrade()
       를 이용하여 sum += grade; 하여 sum 값을 HashMap 에 value로 계속 갱신해 가며 저장한다.
