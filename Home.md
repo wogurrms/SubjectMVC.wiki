@@ -1,4 +1,4 @@
-1091080 정재혁 웹프레임워크 과제
+> 1091080 정재혁 웹프레임워크 과제
 
 1. Subject 클래스에 id, year, semester, code, name, division, grade 지역 변수를 만든다.
 2. MySQL에 나의 수강내역을 모두 업로드 한다.
@@ -14,7 +14,7 @@
       
       jsp페이지에서는 테이블 형식으로 각 key값과 value를 출력하고 상세보기 를 클릭 할 경우 
 
- <a href="${pageContext.request.contextPath}/subjectsForSemester?semester=${subject.key}"/>상세보기
+  a href="${pageContext.request.contextPath}/subjectsForSemester?semester=${subject.key}"상세보기
       a태그를 이용하여 선택된 항목의 key값을 다시 컨트롤러로 보내준다. 
       
       그 후 컨트롤러에서는 
@@ -31,14 +31,14 @@
       오고 없을 시 0을 가져와서 sum 값을 계속 갱신하고 value 값에 저장해 준 후 jsp 페이지로 해쉬맵을 전달하고 view 에서는 가져온
       맵의 데이터들을 출력 해 주며 마지막 총합 부분은 jstl core 태그를 이용하여 
       	
- <c:set var="sum" value="0"/>
+  c:set var="sum" value="0"
      forEach 부분에서 
-     <c:set var="sum" value="${sum+subject.value}"/>
+     c:set var="sum" value="${sum+subject.value}"
        c:set태그를 이용하여 sum 값을 더해서 출력해준다.
-      <tr>
-	<td>합계</td>
-	<td>${sum}</td>
-      </tr>
+      tr
+	td합계/td
+	td${sum}/td
+      /tr
 
  6-3. 수강신청 페이지는 2017 - 1 의 입력은 select 태그를 이용하여 고정되도록 하였고, 이수구분도 select 를 이용하여 직접 입력하지            
       않아도 되도록 테이블을 만들고, 과목 code와 과목명만을 text타입을 이용하여 입력받아서 Controller로 전달하여 DB에 입력합니다.
